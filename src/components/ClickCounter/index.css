@@ -1,0 +1,34 @@
+/* Write your CSS here */
+.container {
+  background-color: #f1f5f8;
+  height: 100vh;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.heading {
+  color: #2d3a35;
+  font-family: roboto;
+  font-size: 40px;
+}
+.pink {
+  color: #c20a72;
+}
+.para {
+  color: #2d3a35;
+  font-family: roboto;
+  font-size: 20px;
+}
+.btn {
+  color: #ffffff;
+  background-color: #007bff;
+  border-style: none;
+  font-size: 20px;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  border-radius: 5px;
+}
